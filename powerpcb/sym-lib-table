@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TPSM63606") (type "KiCad") (uri "${KIPRJMOD}/libraries/TPSM63606/2026-08-19_16-34-35.kicad_sym") (options "") (descr ""))
+)

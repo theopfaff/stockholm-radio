@@ -1,0 +1,293 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "58511af3-5ba2-4fa3-8081-2cf5a0ede2b7")
+	(paper "A3")
+	(title_block
+		(title "Radio Power PCB")
+	)
+	(lib_symbols)
+	(sheet
+		(at 152.4 151.13)
+		(size 114.3 101.6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "39d6f70f-7126-401e-ac8e-b7fd9b3a471c")
+		(property "Sheetname" "05_Controller_Interface"
+			(at 152.4 150.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_monitoring_control.kicad_sch"
+			(at 152.4 253.3146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "powerpcb"
+				(path "/58511af3-5ba2-4fa3-8081-2cf5a0ede2b7"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 151.13)
+		(size 114.3 101.6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "508f8d1e-34a1-4edf-a0e7-5dc8997ebd06")
+		(property "Sheetname" "04_Logic_Buck"
+			(at 25.4 150.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_logic_buck.kicad_sch"
+			(at 25.4 253.3146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "powerpcb"
+				(path "/58511af3-5ba2-4fa3-8081-2cf5a0ede2b7"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 38.1)
+		(size 114.3 101.6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5b9a888b-73d5-48f3-9b3f-56a468a5870b")
+		(property "Sheetname" "02_AMP_LED"
+			(at 152.4 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_amp_led.kicad_sch"
+			(at 152.4 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "powerpcb"
+				(path "/58511af3-5ba2-4fa3-8081-2cf5a0ede2b7"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 279.4 38.1)
+		(size 114.3 101.6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9c9e1e31-d119-4778-8957-7e8997b1c9ce")
+		(property "Sheetname" "03_PI_Buck"
+			(at 279.4 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_pi_buck.kicad_sch"
+			(at 279.4 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "powerpcb"
+				(path "/58511af3-5ba2-4fa3-8081-2cf5a0ede2b7"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 279.4 151.13)
+		(size 114.3 90.17)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bf1e39b3-ba55-4e6b-a089-930fb9ab4e08")
+		(property "Sheetname" "06_Monitoring_Control"
+			(at 279.4 150.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_Monitoring_Control.kicad_sch"
+			(at 279.4 241.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "powerpcb"
+				(path "/58511af3-5ba2-4fa3-8081-2cf5a0ede2b7"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 38.1)
+		(size 114.3 101.6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fe1cf8f3-4ca1-4a28-9199-5a059353f570")
+		(property "Sheetname" "01_Input_Distribution"
+			(at 25.4 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_input_distribution.kicad_sch"
+			(at 25.4 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "powerpcb"
+				(path "/58511af3-5ba2-4fa3-8081-2cf5a0ede2b7"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
