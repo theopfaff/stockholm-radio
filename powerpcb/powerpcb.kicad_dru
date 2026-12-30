@@ -1,0 +1,9 @@
+(version 1)
+
+(rule "INA226 VBUS Nachbarpads"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == B.Reference && (A.Reference == 'U1' || A.Reference == 'U2' || A.Reference == 'U3') && A.Pad_Number == '8' && (B.Pad_Number == '7' || B.Pad_Number == '9')")
+  (constraint clearance (min 0.2mm)))
+
+(rule "INA226 Messleitungen"
+  (condition "A.Type == 'Pad' && (A.Reference == 'U1' || A.Reference == 'U2' || A.Reference == 'U3') && (A.Pad_Number == '7' || A.Pad_Number == '8' || A.Pad_Number == '9') && B.Type == 'Track'")
+  (constraint clearance (min 0.2mm)))

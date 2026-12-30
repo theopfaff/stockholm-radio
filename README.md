@@ -1,3 +1,17 @@
+# Stockholm Radio
+
+## Projektstand vom 30. Dezember 2026
+
+Die [Power-PCB](powerpcb/) ist bestückt. Die [Logic-PCB](logicpcb/) liegt als KiCad-Entwurf vor und ist noch nicht bestückt. Für die Inbetriebnahme übernimmt ein per USB versorgter ESP32 die Steuerung über J5.
+
+**Offener Audiobefund:** Im Bluetooth-Betrieb des JAB5 genügte der 12,288-MHz-Takt des Raspberry Pi, um das leise Störgeräusch zu reproduzieren. Die Ursache des fehlenden Tons im I²S-Betrieb ist noch offen.
+
+- [Messprotokoll, MCLK-Vergleich und nächste Prüfungen](docs/inbetriebnahme.md)
+- [ESP32-Testfirmware für die Power-PCB](esp32_power_test/) · [Bauteilreferenzen](Bauteilreferenzen.xlsx)
+- [Ursprünglicher Entwurf der Logic-PCB](logicpcb/PLAN.md)
+
+Das PlatformIO-Projekt im Hauptverzeichnis testet das Display. Die folgenden Abschnitte beschreiben diese ältere Testkonfiguration.
+
 # ESP32 E-Ink Testfirmware
 
 Minimales PlatformIO-Projekt fuer VS Code. Die Firmware initialisiert ein SPI-E-Ink-Display mit GxEPD2 und haelt die Kalibrierbilder als eigenes Modul bereit, damit sie nach dem Einbau wieder gezielt verwendet werden koennen.

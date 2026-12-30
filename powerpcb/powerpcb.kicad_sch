@@ -35,7 +35,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "06_monitoring_control.kicad_sch"
+		(property "Sheetfile" "05_controller_interface.kicad_sch"
 			(at 152.4 253.3146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81,7 +81,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "05_logic_buck.kicad_sch"
+		(property "Sheetfile" "04_logic_buck.kicad_sch"
 			(at 25.4 253.3146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -219,7 +219,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "06_Monitoring_Control.kicad_sch"
+		(property "Sheetfile" "06_monitoring_control.kicad_sch"
 			(at 279.4 241.8846 0)
 			(show_name no)
 			(do_not_autoplace no)

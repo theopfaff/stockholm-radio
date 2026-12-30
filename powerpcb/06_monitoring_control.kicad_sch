@@ -725,18 +725,6 @@
 		(uuid "ec7d509d-1f55-46f3-9eef-a2ad992f014b")
 	)
 	(junction
-		(at 63.5 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1d97896c-14b5-4ad4-8b2f-62bb6916901b")
-	)
-	(junction
-		(at 63.5 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "22f00377-bda0-42a7-8a70-9b6ddb968384")
-	)
-	(junction
 		(at 76.2 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -759,12 +747,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7435216a-d571-4975-b881-30978b0ed095")
-	)
-	(junction
-		(at 165.1 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "80eed621-5424-404b-8d20-562c18b95473")
 	)
 	(junction
 		(at 88.9 76.2)
@@ -846,36 +828,6 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 177.8) (xy 63.5 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04daba26-9666-42a3-b951-429a0a586abc")
-	)
-	(wire
-		(pts
-			(xy 19.05 101.6) (xy 63.5 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14b2a4c2-c61d-4c42-9fb4-fe773d20e82a")
-	)
-	(wire
-		(pts
-			(xy 66.04 137.16) (xy 19.05 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14db5456-a4c0-45ec-bbb0-9b3798feba27")
-	)
-	(wire
-		(pts
 			(xy 165.1 50.8) (xy 177.8 50.8)
 		)
 		(stroke
@@ -916,16 +868,6 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 60.96) (xy 120.65 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bcc2453-9df0-48a6-8334-4a3715803eed")
-	)
-	(wire
-		(pts
 			(xy 38.1 147.32) (xy 46.99 147.32)
 		)
 		(stroke
@@ -943,16 +885,6 @@
 			(type default)
 		)
 		(uuid "24ab3f36-1d5b-4de8-94f5-eafcb13ec60a")
-	)
-	(wire
-		(pts
-			(xy 66.04 60.96) (xy 19.05 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ddd941c-1bec-4447-b3ff-3b6fdd488757")
 	)
 	(wire
 		(pts
@@ -1006,16 +938,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 177.8) (xy 63.5 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d8b0de0-72dc-4529-a148-d7c7c26c3749")
-	)
-	(wire
-		(pts
 			(xy 63.5 149.86) (xy 63.5 165.1)
 		)
 		(stroke
@@ -1063,6 +985,16 @@
 			(type default)
 		)
 		(uuid "4bc119f5-3802-4c1c-a535-5c9dade89534")
+	)
+	(wire
+		(pts
+			(xy 160.02 60.96) (xy 167.64 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f9e1667-ed63-48ef-890d-997a0cafb6b5")
 	)
 	(wire
 		(pts
@@ -1126,26 +1058,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 60.96) (xy 120.65 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f8da22d-376c-4f5a-9068-5e2ca1343b30")
-	)
-	(wire
-		(pts
-			(xy 19.05 60.96) (xy 19.05 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "633f489c-1208-4669-8ca2-979add4ba882")
-	)
-	(wire
-		(pts
 			(xy 54.61 71.12) (xy 58.42 71.12)
 		)
 		(stroke
@@ -1173,6 +1085,16 @@
 			(type default)
 		)
 		(uuid "724ebec0-fbbc-430c-b42f-a9fa1020a17e")
+	)
+	(wire
+		(pts
+			(xy 58.42 60.96) (xy 66.04 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74c90a3c-a847-41bc-a94b-6ed91415d101")
 	)
 	(wire
 		(pts
@@ -1266,6 +1188,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 137.16) (xy 66.04 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abac8d98-7f87-42cd-8dc8-3fd60b4e13bd")
+	)
+	(wire
+		(pts
 			(xy 50.8 127) (xy 57.15 127)
 		)
 		(stroke
@@ -1326,26 +1258,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 101.6) (xy 63.5 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1d6181c-f795-4848-9a36-9f75766f45ed")
-	)
-	(wire
-		(pts
-			(xy 19.05 137.16) (xy 19.05 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c42096da-f51a-4b92-b377-e501e1a1522f")
-	)
-	(wire
-		(pts
 			(xy 58.42 83.82) (xy 58.42 88.9)
 		)
 		(stroke
@@ -1366,16 +1278,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 101.6) (xy 165.1 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cea6bb5b-2b65-4b71-a30d-918f8846adae")
-	)
-	(wire
-		(pts
 			(xy 50.8 50.8) (xy 57.15 50.8)
 		)
 		(stroke
@@ -1393,16 +1295,6 @@
 			(type default)
 		)
 		(uuid "d6dde8dc-46b8-4649-98e4-74517c50b855")
-	)
-	(wire
-		(pts
-			(xy 165.1 101.6) (xy 165.1 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9f48d69-3132-4070-8852-799cc4a30c3c")
 	)
 	(wire
 		(pts
@@ -1874,6 +1766,54 @@
 			)
 		)
 	)
+	(global_label "24V_BUS"
+		(shape input)
+		(at 58.42 60.96 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "94469768-4f6b-4061-a3b0-4572167164a3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.1496 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "5V1_PI"
+		(shape input)
+		(at 160.02 60.96 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9f22d23c-2793-48c3-bb63-b52d3717a223")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 150.6848 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "3V3_AON"
 		(shape input)
 		(at 90.17 139.7 0)
@@ -1895,6 +1835,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "AMP_24V"
+		(shape input)
+		(at 58.42 137.16 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a63c2861-824f-47f4-9e88-c4ef96c2844b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.1496 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -2098,7 +2062,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 157.48 51.7652 0)
 			(hide yes)
 			(show_name no)
@@ -2179,7 +2143,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 59.3852 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -2260,7 +2224,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 59.3852 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2497,7 +2461,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 50.8 72.898 90)
 			(hide yes)
 			(show_name no)
@@ -2813,7 +2777,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 152.4 72.898 90)
 			(hide yes)
 			(show_name no)
@@ -2893,7 +2857,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 64.77 126.0348 0)
 			(hide yes)
 			(show_name no)
@@ -2975,7 +2939,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 90.678 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -3055,7 +3019,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 152.4 87.122 90)
 			(hide yes)
 			(show_name no)
@@ -3137,7 +3101,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 189.738 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -3217,7 +3181,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 50.8 87.122 90)
 			(hide yes)
 			(show_name no)
@@ -3298,7 +3262,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 160.9852 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3378,7 +3342,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 64.77 49.8348 0)
 			(hide yes)
 			(show_name no)
@@ -3538,7 +3502,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
+		(property "Footprint" "Radio:VSSOP-10_DGS0010A_3x3mm_P0.5mm"
 			(at 198.12 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3642,7 +3606,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 50.8 149.098 90)
 			(hide yes)
 			(show_name no)
@@ -3722,7 +3686,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 50.8 163.322 90)
 			(hide yes)
 			(show_name no)
@@ -3804,7 +3768,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
+		(property "Footprint" "Radio:VSSOP-10_DGS0010A_3x3mm_P0.5mm"
 			(at 96.52 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4068,7 +4032,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 88.138 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -4229,7 +4193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
+		(property "Footprint" "Radio:VSSOP-10_DGS0010A_3x3mm_P0.5mm"
 			(at 96.52 156.21 0)
 			(hide yes)
 			(show_name no)

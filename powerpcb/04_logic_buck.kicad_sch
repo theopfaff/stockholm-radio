@@ -1637,7 +1637,7 @@
 				)
 			)
 		)
-		(property "Value" "LOGIC_FUSE_TBD"
+		(property "Value" "T1.6A 5x20"
 			(at 57.15 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1647,7 +1647,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Schurter_OG_Lateral_P15.00x5.00mm_D1.3mm_Horizontal"
 			(at 57.15 84.328 90)
 			(hide yes)
 			(show_name no)
@@ -1727,7 +1727,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 123.19 129.8448 0)
 			(hide yes)
 			(show_name no)
@@ -1809,7 +1809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 77.1652 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1969,7 +1969,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 127 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -2126,7 +2126,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 102.5652 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -2468,7 +2468,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 123.19 115.8748 0)
 			(hide yes)
 			(show_name no)
@@ -2626,7 +2626,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 123.19 104.4448 0)
 			(hide yes)
 			(show_name no)
@@ -2706,7 +2706,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 105.41 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2863,7 +2863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 93.98 76.2 0)
 			(hide yes)
 			(show_name no)

@@ -2727,7 +2727,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 101.6 94.742 90)
 			(hide yes)
 			(show_name no)
@@ -2797,7 +2797,7 @@
 				)
 			)
 		)
-		(property "Value" "PI_FUSE_TBD"
+		(property "Value" "T3.15A 5x20"
 			(at 54.61 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2807,7 +2807,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Schurter_OG_Lateral_P15.00x5.00mm_D1.3mm_Horizontal"
 			(at 54.61 58.928 90)
 			(hide yes)
 			(show_name no)
@@ -2967,7 +2967,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 123.19 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -3125,7 +3125,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal"
 			(at 269.24 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3207,7 +3207,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 94.9452 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3276,7 +3276,7 @@
 				)
 			)
 		)
-		(property "Value" "PI_SHUNT_TBD"
+		(property "Value" "5mR 1W 1%"
 			(at 182.88 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3286,7 +3286,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm"
 			(at 182.88 58.928 90)
 			(hide yes)
 			(show_name no)
@@ -3530,7 +3530,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 209.2452 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3688,7 +3688,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 86.36 88.138 90)
 			(hide yes)
 			(show_name no)
@@ -3935,7 +3935,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 229.5652 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4017,7 +4017,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 200.66 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4174,7 +4174,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 251.1552 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -4412,7 +4412,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 72.0852 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4483,7 +4483,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TRIM_UP_TBD"
+		(property "Value" "TRIM_OPTION"
 			(at 168.91 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4494,7 +4494,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 169.672 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -4654,7 +4654,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 181.61 90.17 0)
 			(hide yes)
 			(show_name no)
